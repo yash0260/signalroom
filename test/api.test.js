@@ -21,7 +21,7 @@ before(async () => {
       JWT_SECRET: 'test-secret'
     }
   });
-  await new Promise(resolve => setTimeout(resolve, 500));
+  await new Promise(resolve => setTimeout(resolve, 1200));
 });
 
 after(() => {
