@@ -1,0 +1,9 @@
+# Secrets and local runtime data
+.env
+signalroom.db.json
+mail-outbox.json
+
+# Dependency and test artifacts
+node_modules/
+coverage/
+.tmp-*/
