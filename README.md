@@ -18,7 +18,7 @@ Click **Enter demo workspace** to use a preloaded, verified local account and so
 
 ## Workflow
 
-1. Add a background, interests, companies, and location.
+1. Upload a PDF, DOCX, or TXT CV (up to 5 MB), review the extracted text, then add or confirm interests, companies, and location.
 2. Browse 20 public-source startup-leader records.
 3. Open a profile to inspect public facts, source, confidence, and score breakdown.
 4. Prepare and edit a personalised draft.

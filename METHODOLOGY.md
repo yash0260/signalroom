@@ -9,7 +9,7 @@ Signalroom is a review-first workspace for discovering relevant Indian startup l
 - Node.js HTTP server with local JSON persistence.
 - Local registration, verification-code flow, login, signed eight-hour sessions, and a one-click demo workspace.
 - A structured data/founders.json index with 20 public-source records across consumer, fintech, SaaS, healthtech, climate, mobility, and developer-tool contexts.
-- Profile/context form, deterministic weighted matching, founder profile views, editable drafts, and a pipeline.
+- CV upload for PDF, DOCX, and TXT files up to 5 MB; extracted text is shown for user review before it becomes profile context. The app also has deterministic weighted matching, founder profile views, editable drafts, and a pipeline.
 - A safe email-client test: the draft opens as a mailto link addressed only to the signed-in user. The user then records that self-test in the pipeline. No founder email is stored or used.
 
 ## Data sourcing
